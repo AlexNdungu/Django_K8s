@@ -1,0 +1,4 @@
+.env
+venv/
+
+django_k8s/__pycache__/*
